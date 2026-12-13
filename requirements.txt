@@ -1,0 +1,4 @@
+numpy
+shapely
+manifold3d
+trimesh
